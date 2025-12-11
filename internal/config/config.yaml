@@ -1,0 +1,7 @@
+prometheus:
+  baseUrl: "http://localhost:9090"
+
+huggingFace:
+  model: "google/gemma-2-2b-it"
+  url: "https://router.huggingface.co/v1/chat/completions"
+  token: ""
